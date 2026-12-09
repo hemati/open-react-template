@@ -6,9 +6,10 @@ export type Visitor = "bot" | "ios" | "android" | "desktop";
 
 export const HB_PACKAGE = "com.appcoholic.honeyblast";
 
-/** Link-preview crawlers (they fetch the page for the preview card) and other bots are not counted. */
+/** Link-preview crawlers (they fetch the page for the preview card) and other bots are not counted.
+ *  "Dalvik" and "okhttp" are the HTTP clients of Android apps, not browsers: messengers fetch previews with them. */
 const BOT =
-  /whatsapp|facebookexternalhit|facebot|meta-externalagent|twitterbot|telegrambot|slackbot|discordbot|linkedinbot|skypeuripreview|googlebot|bingbot|applebot|pinterest|redditbot|vkshare|viber|snapchat|iframely|embedly|bot|crawler|spider|preview|fetch/i;
+  /whatsapp|facebookexternalhit|facebot|meta-externalagent|twitterbot|telegrambot|slackbot|discordbot|linkedinbot|skypeuripreview|googlebot|bingbot|applebot|pinterest|redditbot|vkshare|viber|snapchat|iframely|embedly|dalvik|okhttp|bot|crawler|spider|preview|fetch/i;
 
 export function classify(userAgent: string | null | undefined): Visitor {
   const ua = (userAgent ?? "").trim();
