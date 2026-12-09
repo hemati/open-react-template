@@ -61,7 +61,7 @@ export default function HoneyBlastPrivacy() {
   return (
     <div style={style.container}>
       <h1 style={style.title}>Honey Blast Privacy Policy</h1>
-      <p>Last updated: 25 November 2026</p>
+      <p>Last updated: 9 December 2026</p>
 
       <p>
         This policy explains which personal data is processed when you use the Android game{' '}
@@ -154,6 +154,10 @@ export default function HoneyBlastPrivacy() {
           <li>
             <strong>InMobi</strong> (InMobi Pte. Ltd.) –{' '}
             <ExternalLink href="https://advertising.inmobi.com/privacy-policy-for-eea">privacy policy</ExternalLink>
+          </li>
+          <li>
+            <strong>Liftoff Monetize</strong> (Liftoff Mobile, Inc.) –{' '}
+            <ExternalLink href="https://liftoff.ai/privacy-policy/">privacy policy</ExternalLink>
           </li>
           <li>
             <strong>Mintegral</strong> –{' '}
@@ -325,7 +329,7 @@ export default function HoneyBlastPrivacy() {
 
       <Section title="10. Transfers outside the EU">
         <p>
-          Google, Meta, Unity, InMobi, Mintegral, PostHog and the ad exchanges named in section 4 may process data in the
+          Google, Meta, Unity, InMobi, Liftoff, Mintegral, PostHog and the ad exchanges named in section 4 may process data in the
           United States and other countries outside the EU. Where this happens, the providers rely on an adequacy decision of the European Commission, on the
           EU–U.S. Data Privacy Framework or on the European Commission&apos;s Standard Contractual Clauses.
         </p>
