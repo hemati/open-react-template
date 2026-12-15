@@ -61,7 +61,7 @@ export default function HoneyBlastPrivacy() {
   return (
     <div style={style.container}>
       <h1 style={style.title}>Honey Blast Privacy Policy</h1>
-      <p>Last updated: 9 December 2026</p>
+      <p>Last updated: 15 December 2026</p>
 
       <p>
         This policy explains which personal data is processed when you use the Android game{' '}
@@ -110,13 +110,13 @@ export default function HoneyBlastPrivacy() {
             Ads. If the game crashes, a crash report is sent to Firebase Crashlytics so that we can fix the error.
           </li>
           <li>
-            Outside the EEA, the United Kingdom and Switzerland, the game records its own screen during the first session
-            after installing it (at most three minutes) and sends the recording to PostHog, so that we can see where new
-            players get stuck.
+            Outside the EEA, the United Kingdom and Switzerland, the game may record its own screen during the first
+            session after installing it and during the first return within seven days (at most ten minutes each) and
+            sends the recording to PostHog, so that we can see where new players get stuck.
           </li>
           <li>
             If you allow notifications, the game reminds you now and then to play. These reminders are planned on your
-            device; no data is sent for them.
+            device. If you agreed to the usage statistics, the game counts when a reminder is shown or opened.
           </li>
         </ul>
       </Section>
@@ -222,13 +222,14 @@ export default function HoneyBlastPrivacy() {
           <strong>Google Analytics for Firebase.</strong> If you agree, the game sends usage statistics to Google: an
           app instance ID, device and operating system information (model, Android version, language, screen size),
           the app version, an approximate location derived from the IP address (country, region), and how the game is
-          used (for example first launch, sessions, engagement time, the ads shown and, if you share the game, that
-          you shared it and which app you picked for it). We use these statistics to
+          used (for example first launch, sessions, engagement time, the ads shown and what they earned, reminders
+          shown or opened and, if you share the game, that you shared it and which app you picked for it). We use these statistics to
           understand and improve the game and its advertising. Legal basis is your consent (Art. 6(1)(a) GDPR,
           § 25(1) TDDDG); without it, Analytics stores no identifier and sends no usage statistics that identify you
           (Google consent mode). You can withdraw your consent at any time via <strong>Settings → Privacy
           settings</strong>. Where no consent is required by law, we rely on our legitimate interest in improving the
-          game (Art. 6(1)(f) GDPR). Google keeps the event data for 2 months.
+          game (Art. 6(1)(f) GDPR). Google keeps the event data for 2 months; we keep a copy for our analyses in Google
+          BigQuery (servers in the EU) for at most 14 months.
         </p>
         <p>
           <strong>Measuring our own ads for the game.</strong> We advertise Honey Blast on Google Ads. Outside the EEA,
@@ -248,13 +249,16 @@ export default function HoneyBlastPrivacy() {
           interest in a stable game (Art. 6(1)(f) GDPR). Crash reports are deleted after 90 days.
         </p>
         <p>
-          <strong>Screen recordings of the first session (PostHog).</strong> To find out where new players get stuck,
-          the game records its own screen during the first session after it is installed, for at most three minutes,
-          and only outside the EEA, the United Kingdom and Switzerland. The recording consists of pictures of the
-          game&apos;s screen (about one per second) and the places on the screen you touch; it does not include other
-          apps, notifications or system dialogs, and the game shows no personal data. It is sent to{' '}
-          <strong>PostHog</strong> (PostHog Inc.) together with a random recording ID, the device model, the Android
-          and app version and the IP address, which PostHog uses only to derive the country and does not store. The
+          <strong>Screen recordings of the first sessions (PostHog).</strong> To find out where new players get stuck,
+          the game may record its own screen during the first session after it is installed and during the first
+          return within seven days, for at most ten minutes each, and only outside the EEA, the United Kingdom and
+          Switzerland. The recording consists of pictures of the game&apos;s screen (about one per second), the places
+          on the screen you touch and markers for game events, for example a finished round, an ad that was shown or a
+          changed setting; it does not include other apps, notifications or system dialogs, and the game shows no
+          personal data. It is sent to <strong>PostHog</strong> (PostHog Inc.) together with a random recording ID, the
+          device model, the Android and app version, the number of days since installing, how often the game was
+          started, the test groups the game is in and the IP address, which PostHog uses only to derive the country
+          and does not store. The
           recordings are stored on PostHog&apos;s servers in the EU and deleted after 30 days. We use them only to
           improve the game, based on our legitimate interest (Art. 6(1)(f) GDPR, where it applies). More information:{' '}
           <ExternalLink href="https://posthog.com/privacy">PostHog privacy policy</ExternalLink>.
