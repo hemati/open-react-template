@@ -111,8 +111,9 @@ export default function HoneyBlastPrivacy() {
           </li>
           <li>
             Outside the EEA, the United Kingdom and Switzerland, the game may record its own screen during the first
-            session after installing it and during the first return within seven days (at most ten minutes each) and
-            sends the recording to PostHog, so that we can see where new players get stuck.
+            session after installing it, during the first return within seven days and during the first visit to its
+            coloring pictures (at most ten minutes each) and sends the recording to PostHog, so that we can see where
+            new players get stuck.
           </li>
           <li>
             If you allow notifications, the game reminds you now and then to play. These reminders are planned on your
@@ -252,9 +253,9 @@ export default function HoneyBlastPrivacy() {
         </p>
         <p>
           <strong>Screen recordings of the first sessions (PostHog).</strong> To find out where new players get stuck,
-          the game may record its own screen during the first session after it is installed and during the first
-          return within seven days, for at most ten minutes each, and only outside the EEA, the United Kingdom and
-          Switzerland. The recording consists of pictures of the game&apos;s screen (about one per second), the places
+          the game may record its own screen during the first session after it is installed, during the first return
+          within seven days and during the first visit to its coloring pictures (until you leave them), for at most ten
+          minutes each, and only outside the EEA, the United Kingdom and Switzerland. The recording consists of pictures of the game&apos;s screen (about one per second), the places
           on the screen you touch and markers for game events, for example a finished round, an ad that was shown or a
           changed setting; it does not include other apps, notifications or system dialogs, and the game shows no
           personal data. It is sent to <strong>PostHog</strong> (PostHog Inc.) together with a random recording ID, the
