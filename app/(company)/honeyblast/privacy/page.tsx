@@ -61,7 +61,7 @@ export default function HoneyBlastPrivacy() {
   return (
     <div style={style.container}>
       <h1 style={style.title}>Honey Blast Privacy Policy</h1>
-      <p>Last updated: 15 December 2026</p>
+      <p>Last updated: 16 December 2026</p>
 
       <p>
         This policy explains which personal data is processed when you use the Android game{' '}
@@ -223,8 +223,10 @@ export default function HoneyBlastPrivacy() {
           app instance ID, device and operating system information (model, Android version, language, screen size),
           the app version, an approximate location derived from the IP address (country, region), and how the game is
           used (for example first launch, sessions, engagement time, the ads shown and what they earned, reminders
-          shown or opened and, if you share the game, that you shared it and which app you picked for it). We use these statistics to
-          understand and improve the game and its advertising. Legal basis is your consent (Art. 6(1)(a) GDPR,
+          shown or opened and, if you share the game, that you shared it and which app you picked for it), as well as
+          technical data on how the game last ended (for example whether Android closed it because memory was low or
+          because it stopped responding, how much memory it used, how long it had run and whether an ad was on screen).
+          We use these statistics to understand and improve the game and its advertising. Legal basis is your consent (Art. 6(1)(a) GDPR,
           § 25(1) TDDDG); without it, Analytics stores no identifier and sends no usage statistics that identify you
           (Google consent mode). You can withdraw your consent at any time via <strong>Settings → Privacy
           settings</strong>. Where no consent is required by law, we rely on our legitimate interest in improving the
